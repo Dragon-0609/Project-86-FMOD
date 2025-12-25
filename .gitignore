@@ -1,0 +1,26 @@
+####################################
+# FMOD Studio Project (place next to your .fspro)
+####################################
+
+# Rider's folder
+**/.idea/
+
+# FMOD local/generated folders (don’t commit)
+**/.cache/
+**/.user/
+**/.unsaved/
+
+# Other common FMOD hidden folders (safe to ignore)
+**/.restore*/
+**/.recycle*/
+
+# macOS cruft sometimes appears in zips
+**/__MACOSX/
+.DS_Store
+
+# Windows cruft
+Thumbs.db
+Desktop.ini
+
+# Optional: ignore built banks if you rebuild them locally / in CI
+/Build/

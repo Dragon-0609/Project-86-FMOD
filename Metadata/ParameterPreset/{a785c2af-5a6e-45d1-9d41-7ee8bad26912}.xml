@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{a785c2af-5a6e-45d1-9d41-7ee8bad26912}">
+		<property name="name">
+			<value>fade_volume</value>
+		</property>
+		<relationship name="folder">
+			<destination>{ff299402-a234-451a-b09b-5c96740c8795}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{ea030e65-ae30-4517-b7a4-c7e2e6de17d1}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{ea030e65-ae30-4517-b7a4-c7e2e6de17d1}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
